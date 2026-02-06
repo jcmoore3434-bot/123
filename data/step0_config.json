@@ -1,0 +1,13 @@
+{
+  "intent": "企业财务绩效分析论文（新写）",
+  "structure_summary": "参考范文章节结构：绪论-案例描述-财务分析-结论",
+  "word_budget": "总字数 10000，按章节比例缩减并细化到段落",
+  "constraints": [
+    "严格按范文结构输出，不自由发挥",
+    "每段字数需贴合预算，偏差不超过 5%",
+    "三级标题注明引用的数据来源"
+  ],
+  "search_query": "thesis writing prompt template",
+  "per_page": 5,
+  "local_skills_dir": "~/.codex/skills"
+}
